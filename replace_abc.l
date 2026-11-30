@@ -1,3 +1,4 @@
+ nic-feature/abc-replacement
 
 %{
 #include <stdio.h>
@@ -36,3 +37,20 @@ int main(int argc, char *argv[])
 
     return 0;
 }
+=======
+%{
+#include <stdio.h>
+%}
+
+%%
+abc      { printf("ABC"); }
+.|\n     { ECHO; }
+%%
+
+int yywrap(void) { return 1; }
+
+int main(void) {
+    yylex();
+    return 0;
+}
+
