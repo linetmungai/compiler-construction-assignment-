@@ -1,0 +1,82 @@
+Verb recognized: is
+Verb recognized: am
+Verb recognized: are
+Verb recognized: were
+Verb recognized: was
+Verb recognized: be
+Verb recognized: being
+Verb recognized: been
+Verb recognized: do
+Verb recognized: does
+Verb recognized: did
+Verb recognized: will
+Verb recognized: would
+Verb recognized: should
+Verb recognized: can
+Verb recognized: could
+Verb recognized: has
+Verb recognized: have
+Verb recognized: had
+Verb recognized: go
+Not a target verb: this
+Not a target verb: island
+Not a target verb: hamster
+Not a target verb: scare
+Not a target verb: wasabi
+Not a target verb: bed
+Not a target verb: beingness
+Not a target verb: dog
+Not a target verb: doeskin
+Not a target verb: didactic
+Not a target verb: william
+Not a target verb: wouldn
+Not a target verb: t
+Not a target verb: shoulder
+Not a target verb: candle
+Not a target verb: couldnt
+Not a target verb: hash
+Not a target verb: shadow
+Not a target verb: going
+Verb recognized: is
+Verb recognized: am
+Verb recognized: are
+Verb recognized: were
+Verb recognized: was
+Verb recognized: be
+Verb recognized: being
+Verb recognized: been
+Verb recognized: do
+Verb recognized: does
+Verb recognized: did
+Verb recognized: will
+Verb recognized: would
+Verb recognized: should
+Verb recognized: can
+Verb recognized: could
+Verb recognized: has
+Verb recognized: have
+Verb recognized: had
+Verb recognized: go
+Not a target verb: Is
+Not a target verb: AM
+Not a target verb: Are
+Not a target verb: WERE
+Not a target verb: Was
+Not a target verb: Be
+Not a target verb: Being
+Not a target verb: Been
+Not a target verb: Do
+Not a target verb: Does
+Not a target verb: Did
+Not a target verb: Will
+Not a target verb: Would
+Not a target verb: Should
+Not a target verb: Can
+Not a target verb: Could
+Not a target verb: Has
+Not a target verb: Have
+Not a target verb: Had
+Not a target verb: Go
+Verb recognized: is
+Verb recognized: go
+Verb recognized: be
